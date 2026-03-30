@@ -1,0 +1,33 @@
+header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  position: fixed;
+  top: 0;
+  left: 0;
+  right: 0;
+  height: 50px;
+  background-color: white;
+  box-shadow: 0 4px 4px rgba(0, 0, 0, 0.4);
+  z-index: 200;
+}
+
+.header-left-section {
+  margin-left: 30px;
+}
+
+.header-right-section {
+  margin-right: 30px;
+}
+
+header button {
+  border: none;
+  background-color: white;
+  padding: 10px 20px 10px 20px;
+  cursor: pointer;
+  transition: background-color 0.15s;
+}
+
+header button:hover {
+  background-color: rgb(201, 201, 201);
+}

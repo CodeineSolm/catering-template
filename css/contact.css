@@ -1,0 +1,48 @@
+.contact-container {
+  display: flex;
+  flex-direction: column;
+  margin-bottom: 100px;
+  padding-left: 300px;
+  padding-right: 300px;
+}
+
+.contact-main-text {
+  font-size: 50px;
+  margin-bottom: 50px;
+}
+
+.contact-description-text {
+  margin-bottom: 20px;
+  font-size: 18px;
+}
+
+.contact-address-text {
+  font-size: 25px;
+  color: rgb(96, 125, 139);
+  margin-bottom: 20px;
+}
+
+.contact-mail-text {
+  font-size: 18px;
+  margin-bottom: 10px;
+}
+
+.contact-container input {
+  font-size: 18px;
+  padding: 10px 5px 10px 5px;
+  border: solid;
+  border-width: 1px;
+  margin-bottom: 10px;
+}
+
+.send-message-btn {
+  padding: 20px;
+  border: none;
+  cursor: pointer;
+  transition: background-color 0.15s;
+  font-size: 18px;
+}
+
+.send-message-btn:hover {
+  background-color: gray;
+}

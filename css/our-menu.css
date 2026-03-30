@@ -1,0 +1,41 @@
+.our-menu-container {
+  display: flex;
+  margin-left: 200px;
+  margin-right: 200px;
+  margin-bottom: 70px;
+  justify-content: center;
+}
+
+.our-menu-left-section,
+.our-menu-right-section {
+  flex: 1;
+  padding-left: 70px;
+  padding-right: 70px;
+}
+
+.our-menu-left-section {
+  display: flex;
+  flex-direction: column;
+  padding-top: 20px;
+}
+
+.our-menu-main-text {
+  text-align: center;
+  font-size: 50px;
+  margin-bottom: 60px;
+}
+
+.item {
+  display: flex;
+  flex-direction: column;
+  margin-bottom: 50px;
+}
+
+.item-name {
+  margin-bottom: 25px;
+  font-size: 25px;
+}
+
+.item-description {
+  color: gray;
+}

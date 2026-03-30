@@ -1,0 +1,49 @@
+.about-catering-container {
+  display: flex;
+  margin-left: 250px;
+  margin-right: 250px;
+  margin-bottom: 100px;
+}
+
+.about-catering-left-section, 
+.about-catering-right-section {
+  flex: 1;
+  padding-left: 70px;
+  padding-right: 70px;
+}
+
+.about-catering-left-section img {
+  width: 100%;
+  object-fit: contain;
+}
+
+.about-catering-right-section {
+  padding-top: 30px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.about-catering-main-text {
+  font-size: 48px;
+  margin-bottom: 60px;
+}
+
+.about-catering-sub-text {
+  font-size: 30px;
+  margin-bottom: 30px;
+}
+
+.about-catering-description-text {
+  font-size: 20px;
+  line-height: 32px;
+}
+
+.seasonal-span {
+  background-color: rgb(201, 201, 201);
+  padding: 5px 10px 5px 10px;
+}
+
+.about-catering-description-text p {
+  color: gray;
+}

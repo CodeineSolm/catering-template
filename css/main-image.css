@@ -1,0 +1,14 @@
+.main-image-container {
+  display: flex;
+  justify-content: center;
+  position: relative;
+  margin-bottom: 70px;
+}
+
+.main-image-text {
+  position: absolute;
+  bottom: 30px;
+  left: 170px;
+  font-size: 36px;
+  color: gray;
+}
